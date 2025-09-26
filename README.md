@@ -1,0 +1,2 @@
+# Whitecircle_hrms
+deploy :-
